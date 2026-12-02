@@ -1,0 +1,12 @@
+
+# Compiled C++ files
+*.out
+pascals
+rotate_image
+rotate_image_optimized
+
+# Temporary files
+tempCodeRunnerFile.cpp
+
+# VS Code
+.vscode/
